@@ -2,31 +2,15 @@
   "generated_date": "2026-12-16",
   "components": [
     {
-      "id": "gateway",
+      "id": "usage",
       "state": "operational"
     },
     {
-      "id": "policy_gate",
+      "id": "weather",
       "state": "operational"
-    },
-    {
-      "id": "scheduler",
-      "state": "operational"
-    },
-    {
-      "id": "memory",
-      "state": "unknown"
     },
     {
       "id": "briefing",
-      "state": "operational"
-    },
-    {
-      "id": "backup",
-      "state": "current"
-    },
-    {
-      "id": "sentinel",
       "state": "operational"
     }
   ]
