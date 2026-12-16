@@ -1,0 +1,33 @@
+{
+  "generated_date": "2026-12-16",
+  "components": [
+    {
+      "id": "gateway",
+      "state": "operational"
+    },
+    {
+      "id": "policy_gate",
+      "state": "operational"
+    },
+    {
+      "id": "scheduler",
+      "state": "operational"
+    },
+    {
+      "id": "memory",
+      "state": "unknown"
+    },
+    {
+      "id": "briefing",
+      "state": "operational"
+    },
+    {
+      "id": "backup",
+      "state": "current"
+    },
+    {
+      "id": "sentinel",
+      "state": "operational"
+    }
+  ]
+}
