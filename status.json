@@ -3,7 +3,7 @@
   "components": [
     {
       "id": "usage",
-      "state": "operational"
+      "state": "unknown"
     },
     {
       "id": "weather",
