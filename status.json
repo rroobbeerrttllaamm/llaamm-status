@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-23",
+  "generated_date": "2026-12-24",
   "components": [
     {
       "id": "usage",
@@ -11,7 +11,7 @@
     },
     {
       "id": "briefing",
-      "state": "operational"
+      "state": "degraded"
     }
   ]
 }
